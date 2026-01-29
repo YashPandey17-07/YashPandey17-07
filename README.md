@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi I'm Yash Pandey
 
-<!--
-**YashPandey17-07/YashPandey17-07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ D.Pharma(ayurveda) and B.Pharm Graduate transitioning into Data Analytics  
+ Skilled in Python, SQL, Excel & Power BI  
+ Actively building analytics projects and seeking Remote Data Analyst opportunities
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  About Me
+
+I am passionate about analyzing data to generate insights and solve business problems.  
+I enjoy working with real-world datasets and building dashboards and reports.
+
+---
+
+##  Technical Skills
+
+- Python (Pandas, NumPy, Matplotlib, Seaborn)
+- SQL (MySQL Basics)
+- Microsoft Excel (Advanced formulas, Pivot Tables)
+- Power BI (Interactive Dashboards)
+- Tableau
+- Git & GitHub
+
+---
+
+##  Featured Projects
+
+🔹 Diabetes Analytics Dashboard (Power BI)  
+https://github.com/YashPandey17-07/Diabetes-Analytics-PowerBI
+
+🔹 Customer Purchase Analysis (Excel)  
+https://github.com/YashPandey17-07/Customer_Purchase_Analysis
+
+🔹 Student Performance Analysis (Python)  
+https://github.com/YashPandey17-07/Student_Performance_Analysis
+
+---
+
+##  Contact Me
+
+📧 Email: yashpandey15911@gmail.com  
+🔗 LinkedIn: www.linkedin.com/in/yash-panday-1227b026a
+
+ Open to Remote Data Analyst Fresher Jobs / Data Analytics Internship opportunities
+
