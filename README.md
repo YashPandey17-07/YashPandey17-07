@@ -1,6 +1,6 @@
 # Hi I'm Yash Pandey
 
- D.Pharma(ayurveda) and B.Pharm Graduate transitioning into Data Analytics  
+ B.Pharm Graduate and D.Pharma(ayurveda) Graduate and transitioning into Data Analytics and Healthcare Analyst 
  Skilled in Python, SQL, Excel & Power BI  
  Actively building analytics projects and seeking Remote Data Analyst opportunities
 
